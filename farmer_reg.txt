@@ -1,0 +1,2 @@
+description: As a Farmer, I want to create a new farmer profile so that I can enroll myself in the system
+acceptance criteria: OTP is sent to the user's mobile. Confirmation email is sent to the registered email.
