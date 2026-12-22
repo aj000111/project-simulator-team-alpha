@@ -1,0 +1,4 @@
+description: As a Delivery Man, I want to create a new delivery man profile so that I can enroll myself in the system.
+acceptance criteria: An OTP is sent to the user's mobile.
+
+Confirmation email is sent to the registered email.
