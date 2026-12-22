@@ -1,0 +1,2 @@
+feature description:As a Farmer, I want to view my sales report so that I can know my monthly or yearly earnings. 
+acceptance criteria: Show the list table of sales and income
